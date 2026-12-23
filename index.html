@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Project management and tracker</title>
+    <style>
+        /* Make iframe fill the whole screen */
+        iframe {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            border: none;
+        }
+    </style>
+</head>
+<body>
+    <iframe src="https://script.google.com/macros/s/AKfycbzJgaM4Ij5SSKqZ15KQKaOihYf3yogDDNE8jPD0JfFBMfAAqTb1NFuDw58ftxAjPDEmnw/exec"
+            allowfullscreen></iframe>
+
+    <script>
+                window.onload = function() {
+                    const iframe = document.querySelector('iframe');
+                    if (iframe) {
+                        iframe.requestFullscreen().catch((err) => {
+                            console.error(`Error attempting to enable full-screen mode: ${err.message}`);
+                        });
+                    } else {
+                        console.error("Iframe not found in the document.");
+                    }
+                };
+    </script>
+</body>
+</html>
